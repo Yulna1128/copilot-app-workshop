@@ -2,35 +2,11 @@
   "role": "xiangqi-page-builder",
   "model": "mai-code-2",
   "mode": "autopilot",
-  "session_id": "9d7340b7-f349-434d-97e2-38ae92c91a3f",
-  "timestamp": "2026-12-02T08:38:12.443140+00:00",
+  "session_id": "2dc4a7bc-1634-4304-be03-cf1c383d45b0",
+  "timestamp": "2026-12-08T02:37:42.819653+00:00",
   "events": [
     {
       "type": "SessionEventType.PENDING_MESSAGES_MODIFIED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
       "agent_id": null
     },
     {
@@ -50,51 +26,11 @@
       "agent_id": null
     },
     {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
       "type": "SessionEventType.SESSION_MCP_SERVERS_LOADED",
       "agent_id": null
     },
     {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
       "type": "SessionEventType.SESSION_INFO",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
       "agent_id": null
     },
     {
@@ -131,10 +67,6 @@
     },
     {
       "type": "SessionEventType.UNKNOWN",
-      "agent_id": null
-    },
-    {
-      "type": "SessionEventType.SESSION_MCP_SERVER_STATUS_CHANGED",
       "agent_id": null
     },
     {
